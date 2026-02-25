@@ -1,0 +1,9 @@
+pydantic
+pydantic-settings
+pymupdf
+qdrant-client[fastembed]
+langchain-text-splitters
+python-dotenv
+deepagents
+langchain[google-genai,groq]
+sentence-transformers
